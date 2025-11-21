@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Fotografía - Vanesa Ostoich</title>
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Iconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">
+        <!-- Logo SVG VO -->
+        <svg class="logo-icon" viewBox="0 0 32 32" aria-hidden="true">
+          <circle cx="16" cy="16" r="16" fill="var(--logo-circle)" />
+          <text
+            x="50%"
+            y="50%"
+            text-anchor="middle"
+            dominant-baseline="central"
+            font-family="Poppins, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+            font-size="12"
+            font-weight="600"
+            letter-spacing="1"
+            fill="var(--logo-text-color)"
+          >
+            VO
+          </text>
+        </svg>
+        <span class="logo-text">Vanesa Ostoich</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav">
+        <ul>
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#events" class="nav-link">Eventos</a></li>
+          <li><a href="#portraits" class="nav-link">Retratos</a></li>
+          <li><a href="#about" class="nav-link">Sobre mí</a></li>
+          <li><a href="#contact" class="nav-link">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Cambiar tema">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+
+        <a href="#contact" class="btn-primary btn-header">Reservar sesión</a>
+
+        <!-- Menú mobile -->
+        <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <p class="hero-kicker">Fotografía de eventos y retratos</p>
+        <h1>Momentos reales, recuerdos para siempre.</h1>
+        <p class="hero-text">
+          Capturo historias auténticas con luz natural, emoción y detalles que cuentan quiénes son.
+        </p>
+        <div class="hero-actions">
+          <a href="#events" class="btn-primary">Ver eventos</a>
+          <a class="btn-outline"
+             href="https://wa.me/5491112345678?text=Hola,%20vi%20tu%20portfolio%20y%20quiero%20más%20info%20sobre%20una%20sesión%20de%20fotos."
+             target="_blank"
+             rel="noopener">
+            <i class="fa-brands fa-whatsapp" style="margin-right: .4rem;"></i>
+            WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-slider">
+        <div class="hero-image-wrapper">
+          <img id="hero-image" src="images/hero-1.webp" alt="Pareja abrazándose al atardecer" />
+        </div>
+        <div class="hero-slider-controls">
+          <button class="slider-arrow" id="prev-slide" aria-label="Foto anterior">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+          <div class="slider-dots" id="slider-dots"></div>
+          <button class="slider-arrow" id="next-slide" aria-label="Foto siguiente">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO: EVENTOS -->
+  <section id="events" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Eventos</h2>
+        <p>Cobertura de eventos sociales y corporativos, cuidando cada detalle.</p>
+      </div>
+
+      <div class="grid-cards">
+        <article class="photo-card">
+          <div class="photo-thumb">
+            <img src="images/evento-1.jpg" alt="Evento social al aire libre" />
+          </div>
+          <div class="photo-card-body">
+            <h3>Fiesta de compromiso</h3>
+            <p class="photo-meta">Evento social · 2024</p>
+          </div>
+        </article>
+
+        <article class="photo-card">
+          <div class="photo-thumb">
+            <img src="images/evento-2.jpg" alt="Evento corporativo" />
+          </div>
+          <div class="photo-card-body">
+            <h3>Evento corporativo</h3>
+            <p class="photo-meta">Lanzamiento de marca</p>
+          </div>
+        </article>
+
+        <article class="photo-card">
+          <div class="photo-thumb">
+            <img src="images/evento-3.jpg" alt="Detalle de decoración" />
+          </div>
+          <div class="photo-card-body">
+            <h3>Detalles</h3>
+            <p class="photo-meta">Decoración &amp; ambientación</p>
+          </div>
+        </article>
+
+        <article class="photo-card">
+          <div class="photo-thumb">
+            <img src="images/evento-4.jpg" alt="Gente disfrutando un evento" />
+          </div>
+          <div class="photo-card-body">
+            <h3>After office</h3>
+            <p class="photo-meta">Cobertura de evento</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO: RETRATOS -->
+  <section id="portraits" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Retratos</h2>
+        <p>Retratos naturales para profesionales, artistas y marcas personales.</p>
+      </div>
+
+      <div class="grid-cards">
+        <article class="photo-card">
+          <div class="photo-thumb">
+            <img src="images/retrato-1.jpg" alt="Retrato profesional" />
+          </div>
+          <div class="photo-card-body">
+            <h3>Retrato profesional</h3>
+            <p class="photo-meta">Estudio · Luz suave</p>
+          </div>
+        </article>
+
+        <article class="photo-card">
+          <div class="photo-thumb">
+            <img src="images/retrato-2.jpg" alt="Retrato en exterior" />
+          </div>
+          <div class="photo-card-body">
+            <h3>Retrato lifestyle</h3>
+            <p class="photo-meta">Exterior · Luz natural</p>
+          </div>
+        </article>
+
+        <article class="photo-card">
+          <div class="photo-thumb">
+            <img src="images/retrato-3.jpg" alt="Pareja en la playa" />
+          </div>
+          <div class="photo-card-body">
+            <h3>Parejas</h3>
+            <p class="photo-meta">Sesión en la playa</p>
+          </div>
+        </article>
+
+        <article class="photo-card">
+          <div class="photo-thumb">
+            <img src="images/retrato-4.jpg" alt="Retrato creativo" />
+          </div>
+          <div class="photo-card-body">
+            <h3>Retrato creativo</h3>
+            <p class="photo-meta">Estudio · Editorial</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE MÍ -->
+  <section id="about" class="section">
+    <div class="container about-grid">
+      <div class="about-photo">
+        <img src="images/fotografa.jpg" alt="Retrato de la fotógrafa" />
+      </div>
+      <div class="about-content">
+        <h2>Sobre mí</h2>
+        <p>
+          Hola, soy <strong>Vanesa Ostoich</strong>, especializada en fotografía de eventos y retratos.
+          Me obsesionan la luz natural, los detalles y los momentos genuinos.
+        </p>
+        <p>
+          Trabajo con personas y marcas que buscan imágenes honestas, elegantes y atemporales.
+          Más que fotos, creo recuerdos que se sienten reales incluso después de muchos años.
+        </p>
+
+        <ul class="about-list">
+          <li>+7 años de experiencia</li>
+          <li>Más de 100 eventos cubiertos</li>
+          <li>Sesiones personalizadas según tu historia</li>
+        </ul>
+
+        <a href="#contact" class="btn-primary">Consultar disponibilidad</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contact" class="section section-alt">
+    <div class="container contact-grid">
+      <!-- Info -->
+      <div class="contact-info">
+        <h2>Contacto</h2>
+        <p>
+          Contame sobre tu evento o sesión que tenés en mente y te respondo en menos de 24 hs
+          con toda la info de packs y disponibilidad.
+        </p>
+
+        <ul class="contact-list">
+          <li><i class="fa-solid fa-envelope"></i> hola@tufotografia.com</li>
+          <li><i class="fa-solid fa-phone"></i> +54 9 11 0000 0000</li>
+          <li><i class="fa-brands fa-whatsapp"></i> +54 9 11 0000 0000</li>
+          <li><i class="fa-brands fa-instagram"></i> @tufotografia</li>
+        </ul>
+
+        <div class="contact-social">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://wa.me/5491112345678"
+             target="_blank"
+             rel="noopener"
+             aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div class="contact-form-wrapper">
+        <form class="contact-form" autocomplete="off">
+          <div class="form-row">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" required />
+          </div>
+
+          <div class="form-row">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+
+          <div class="form-row">
+            <label for="tipo">Tipo de sesión</label>
+            <select id="tipo" name="tipo">
+              <option value="evento">Evento</option>
+              <option value="retrato">Retratos</option>
+              <option value="familia">Familia</option>
+              <option value="marca">Marca personal</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="4" required
+              placeholder="Fecha, lugar y cualquier detalle que quieras compartir..."></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary btn-full">Enviar mensaje</button>
+          <p class="form-success" id="form-success" hidden>¡Gracias! Tu mensaje fue enviado.</p>
+        </form>
+      </div>
+  </section>
+
+  <!-- WHATSAPP FLOTANTE -->
+  <a href="https://wa.me/5491112345678?text=Hola,%20quiero%20consultar%20por%20una%20sesión%20de%20fotos."
+     class="whatsapp-floating"
+     target="_blank"
+     rel="noopener"
+     aria-label="Escribir por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Vanesa Ostoich. Todos los derechos reservados.</p>
+      <p>Hecho con ♥ por Tu Nombre.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
