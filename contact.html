@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto | Vanesa Ostoich</title>
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="light-theme">
+
+  <nav class="navbar navbar-expand-lg navbar-light bg-body-tertiary shadow-sm fixed-top main-navbar">
+    <div class="container">
+      <a class="navbar-brand fw-semibold" href="index.html">
+        Vanesa Ostoich <span class="brand-sub">Fotografía</span>
+      </a>
+
+      <button id="themeToggle" class="btn btn-outline-secondary theme-toggle-btn me-2" type="button">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="portfolios.html">Portfolios</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">Sobre mí</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="section-padding-top">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-md-6">
+          <h1 class="section-title mb-3">Contacto</h1>
+          <p>
+            Contame sobre tu boda, evento o sesión que tenés en mente.
+            Cuantos más detalles compartas, mejor puedo ayudarte.
+          </p>
+          <ul class="list-unstyled mt-3 contact-info">
+            <li><i class="fa-solid fa-envelope me-2"></i>vanesa@example.com</li>
+            <li><i class="fa-brands fa-whatsapp me-2"></i>+54 9 11 1234 5678</li>
+            <li><i class="fa-solid fa-location-dot me-2"></i>Ciudad / Provincia</li>
+          </ul>
+        </div>
+
+        <div class="col-md-6">
+          <!-- Podés conectar este form con Formspree, Netlify, etc. -->
+          <form class="contact-form">
+            <div class="mb-3">
+              <label for="name" class="form-label">Nombre completo</label>
+              <input type="text" class="form-control" id="name" required />
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" class="form-control" id="email" required />
+            </div>
+            <div class="mb-3">
+              <label for="type" class="form-label">Tipo de sesión</label>
+              <select id="type" class="form-select">
+                <option>Boda</option>
+                <option>Retrato</option>
+                <option>Evento</option>
+                <option>Otro</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Mensaje</label>
+              <textarea id="message" rows="4" class="form-control" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Enviar consulta</button>
+            <p class="small text-muted mt-2">
+              *Este formulario es de ejemplo. Para hacerlo funcional podés conectarlo a un servicio como Formspree.
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <p class="mb-2 mb-md-0 small">
+        © <span id="year"></span> Vanesa Ostoich Fotografía.
+      </p>
+      <div class="footer-links">
+        <a href="https://www.instagram.com" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.facebook.com" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5491112345678" class="whatsapp-btn" target="_blank">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
