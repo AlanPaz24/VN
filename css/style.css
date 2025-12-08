@@ -75,6 +75,22 @@ body.dark-theme .navbar-brand {
   color: var(--text-light) !important;
 }
 
+/* Estilo general del botón (borde) */
+.navbar-toggler {
+  border-color: rgba(0, 0, 0, 0.3);
+}
+
+/* En modo oscuro aclaramos borde e ícono */
+body.dark-theme .navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+body.dark-theme .navbar-toggler-icon {
+  /* aclara el ícono por completo */
+  filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+
 /* HERO */
 
 .hero-section {
